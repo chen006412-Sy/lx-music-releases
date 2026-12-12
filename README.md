@@ -8,6 +8,31 @@ OY Music 是一款面向 Windows 和 Android 的音乐播放器。名字取自 O
 - **Android**：黑胶播放页、居中滚动歌词与锁屏播放控件。
 - **双端**：支持歌单导入与管理、离线缓存、定时停播，以及客户端内检查更新。
 
+## 界面预览
+
+### Windows
+
+**深色主题 · 播放队列**
+
+![OY Music Windows 深色主界面：悬浮播放栏与右侧播放队列](docs/OY-Music-Windows-Dark.webp)
+
+**黑胶播放页**
+
+![OY Music Windows 黑胶播放页：唱盘与居中歌词区](docs/OY-Music-Windows-Vinyl.webp)
+
+<details>
+<summary>查看 Windows 浅色主题</summary>
+
+![OY Music Windows 浅色主界面：悬浮播放栏与右侧播放队列](docs/OY-Music-Windows-Light.webp)
+
+</details>
+
+### Android
+
+![Android 界面：黑胶与居中歌词](docs/android-preview.png)
+
+*截图中的曲目信息已打码，封面使用占位图。Android 沿用此前的界面截图。*
+
 ## 下载
 
 前往 [GitHub Releases](https://github.com/chen006412-Sy/lx-music-releases/releases)，选择 Windows 安装包或 Android APK。支持的架构、版本和具体改动以对应发布说明为准。历史版本仍可在 Releases 页面查看。
